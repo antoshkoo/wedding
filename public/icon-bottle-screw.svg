@@ -1,0 +1,7 @@
+<svg width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="38" height="38" fill="white" fill-opacity="0.01"/>
+<rect x="6" y="2" width="26.8421" height="9.84211" rx="2" fill="black"/>
+<rect x="14.9474" y="26.158" width="8.94737" height="9.84211" rx="2" fill="black"/>
+<line x1="19.5264" y1="11.842" x2="19.5264" y2="18.9999" stroke="black" stroke-width="2"/>
+<path d="M19.8683 18.1052L17.6315 19.8259L20.3157 21.5465L17.6315 23.6113L20.3157 25.3319L17.6315 27.3967L20.3157 29.1174L17.6315 31.5263L20.3157 32.8684L17.6315 35.5526" stroke="black"/>
+</svg>

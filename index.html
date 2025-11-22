@@ -5,19 +5,44 @@
     <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Anton & Yeva 's Date</title>
+    <link href="public/favicon-dark.svg" rel="icon" media="(prefers-color-scheme: light)" />
+    <link href="public/favicon-light.svg" rel="icon" media="(prefers-color-scheme: dark)" />
   </head>
   <body>
     <div id="app" class="wrapper">
-      <h3>Один большой день</h3>
-      <h1>Soon</h1>
-      <img src="/public/we_are_hinkaly.png" alt="Hinkaly Logo" width="40%" />
-      <div class="footer">
-        <div class="mountains"></div>
-        <div class="negresi">
-          <img src="/public/chateau.png" alt="Negresi Estate" />
+      <header>
+        <h3>Сохраните нашу дату!</h3>
+        <h1>25.09.2026</h1>
+      </header>
+      <main>
+        <div class="family">
+          <img src="public/we_are_hinkaly.webp" width="40%" />
+          <div class="mountains"></div>
         </div>
-      </div>
+        <div class="chateau">
+          <img class="church" src="public/chateau.webp" alt="Negresi Estate" />
+          <div class="forest"><img src="public/forest.svg" alt="Forest" /></div>
+        </div>
+        <div class="text-details">
+          <p>
+            Мы собираемся обручиться в этот день и будем рады, если вы присоединитесь к нашему
+            празднику.
+          </p>
+          <p>Все детали мы вышлем позже, как только завершим организацию.</p>
+        </div>
+      </main>
+      <footer>
+        <div class="location">
+          <a href="https://maps.app.goo.gl/7kn5Y7XRTq6dE3Mu7" target="_blank"
+            ><i class="icon bottle-screw"></i> Georgia, Kvareli</a
+          >
+          <a href="https://www.instagram.com/nekresiestate/" target="_blank">
+            <i class="icon instagram"></i> Nekresi Estate</a
+          >
+        </div>
+      </footer>
     </div>
+    <div class="overlay"></div>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

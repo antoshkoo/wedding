@@ -1,11 +1,12 @@
-import { defineConfig } from 'vite'
+import { defineConfig } from 'vite';
 
 export default defineConfig({
+  server: {
+    host: true,
+  },
   css: {
     preprocessorOptions: {
-      scss: {
-        // additionalData: `$injectedColor: orange;`,
-      },
+      scss: {},
     },
   },
-})
+});
